@@ -1,10 +1,16 @@
 # atlas-132-zepola
 
-Parametric EQ where you directly drag interactive poles and zeros on the Z-plane
+**Pole and zero** · Position poles and zeros to design a filter.
+
+![Atlas 132 Pole and zero CLAP editor with Pole freq, Pole R, Zero freq and Zero R controls](docs/screenshot.png)
+
+[More in EQ and dynamics](https://github.com/offlineartisan/gedk-atlas#eq-and-dynamics) · [Browse all 150 plugins](https://github.com/offlineartisan/gedk-atlas)
 
 ## Background
 
 Built from [LIMUNIMI/ZePolA](https://github.com/LIMUNIMI/ZePolA) (MIT) as a real-time stereo CLAP plugin (Audio Effect) with an embedded software-rendered Arcade Phosphor UI, ported to pure Rust DSP using [GEDK](https://github.com/offlineartisan/gedk).
+
+Upstream project description — Parametric EQ where you directly drag interactive poles and zeros on the Z-plane
 
 ## Download (Linux & macOS CLAP)
 
