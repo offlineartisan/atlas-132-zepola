@@ -1,6 +1,6 @@
 [package]
 name = "atlas-132-zepola"
-version = "0.5.0"
+version = "0.5.1"
 edition = "2024"
 license = "MIT"
 description = "Parametric EQ where you directly drag interactive poles and zeros on the Z-plane"
